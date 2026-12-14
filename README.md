@@ -94,3 +94,15 @@ Any other address is refused, and nothing is checked.
 VibeFix also works on Shopify stores. The [free Shopify homepage accessibility checker](https://vibe-fixer.com/tools/shopify-accessibility-checker) runs an automated, read-only check of a store's public homepage against what software can test of WCAG 2.0 and 2.1, Levels A and AA (not WCAG 2.2). If it finds issues, our AI agent can fix them in your theme's code on an unpublished copy. You preview the copy and publish it yourself, and the AI agent re-checks your live store. Details: [VibeFix for Shopify stores](https://vibe-fixer.com/stores).
 
 [VibeFix for Shopify stores](https://vibe-fixer.com/stores) · [Free Shopify accessibility checker](https://vibe-fixer.com/tools/shopify-accessibility-checker) · [Privacy](https://vibe-fixer.com/privacy) · [Terms](https://vibe-fixer.com/terms) · [help@vibe-fixer.com](mailto:help@vibe-fixer.com)
+
+## Guides
+
+- [Fix Lovable app not working: 16 fixes](https://vibe-fixer.com/guides/fix-broken-lovable-app)
+- [Base44 support: who to contact and how to fix your app](https://vibe-fixer.com/guides/base44-support)
+- [Lovable support: who to contact and how to fix your app](https://vibe-fixer.com/guides/lovable-support)
+- [Bolt.new support: who to contact and how to fix your app](https://vibe-fixer.com/guides/bolt-support)
+- [Replit expert: what Replit offers, and who else can help](https://vibe-fixer.com/guides/replit-expert)
+- [Fix my app: free check, then a fix in your code](https://vibe-fixer.com/guides/fix-my-app)
+- [Vibe code cleanup: what it involves, what it costs](https://vibe-fixer.com/guides/vibe-code-cleanup)
+- [accessiBe alternative for Shopify: 3 types, with prices](https://vibe-fixer.com/guides/accessibe-alternative-shopify)
+- [Free Shopify Accessibility Checker (Homepage)](https://vibe-fixer.com/tools/shopify-accessibility-checker)
